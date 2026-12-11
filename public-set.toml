@@ -1,0 +1,84 @@
+# Exclusion is a source-side matter; the cut has consumed those rows.
+namespace = "org.superloop-tools.public-set"
+version = [1, 0, 0]
+
+[exclude]
+rows = []
+
+[[include.rows]]
+pattern = ".gitignore"
+
+[[include.rows]]
+pattern = ".linter/environments.toml"
+
+[[include.rows]]
+pattern = ".linter/lists.toml"
+
+[[include.rows]]
+pattern = ".linter/owners.toml"
+
+[[include.rows]]
+pattern = ".linter/policies.toml"
+
+[[include.rows]]
+pattern = ".linter/shape.toml"
+
+[[include.rows]]
+pattern = "CHANGELOG.md"
+
+[[include.rows]]
+pattern = "Cargo.toml"
+
+[[include.rows]]
+pattern = "LICENSE-CODE"
+
+[[include.rows]]
+pattern = "LICENSE-DOCS"
+
+[[include.rows]]
+pattern = "README.md"
+
+[[include.rows]]
+pattern = "docs/shared-library-provenance.toml"
+
+[[include.rows]]
+pattern = "packages/superloop-execwrap/Cargo.toml"
+
+[[include.rows]]
+pattern = "packages/superloop-execwrap/README.md"
+
+[[include.rows]]
+pattern = "packages/superloop-execwrap/src/lib.rs"
+
+[[include.rows]]
+pattern = "packages/superloop-execwrap/src/tests/mod.rs"
+
+[[include.rows]]
+pattern = "packages/superloop-execwrap/src/writer.rs"
+
+[[include.rows]]
+pattern = "packages/superloop-execwrap/tests/subprocess_contract.rs"
+
+[[include.rows]]
+pattern = "packages/superloop-test-support/Cargo.toml"
+
+[[include.rows]]
+pattern = "packages/superloop-test-support/README.md"
+
+[[include.rows]]
+pattern = "packages/superloop-test-support/src/lib.rs"
+
+[[include.rows]]
+pattern = "packages/superloop-test-support/src/tests.rs"
+
+[[include.rows]]
+pattern = "public-set.toml"
+
+[[include.rows]]
+pattern = "rust-toolchain.toml"
+
+[public]
+licence_code = "LICENSE-CODE"
+licence_docs = "LICENSE-DOCS"
+name = "superloop-tools-shared"
+readme = "README.md"
