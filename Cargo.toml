@@ -1,13 +1,17 @@
 # Generated from the selected tools workspace.
 [workspace]
 members = [
+    "packages/superloop-byte-match",
     "packages/superloop-execwrap",
+    "packages/superloop-file-publication",
+    "packages/superloop-machine-output",
+    "packages/superloop-publication-selection",
     "packages/superloop-test-support",
 ]
 resolver = "3"
 
 [workspace.package]
-version = "0.20.0"
+version = "0.21.0"
 edition = "2024"
 rust-version = "1.90"
 license = "GPL-3.0-or-later"
@@ -16,10 +20,15 @@ authors = ["Orchestration helpers authors"]
 
 
 [workspace.dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
 tempfile = "3"
 textwrap = "0.16"
 thiserror = "2"
 tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+url = "2"
 
 [workspace.lints.rust]
 deprecated_safe = { level = "deny", priority = -1 }
