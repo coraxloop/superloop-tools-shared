@@ -90,6 +90,9 @@ pattern = "packages/superloop-machine-output/README.md"
 pattern = "packages/superloop-machine-output/src/lib.rs"
 
 [[include.rows]]
+pattern = "packages/superloop-machine-output/src/observation.rs"
+
+[[include.rows]]
 pattern = "packages/superloop-machine-output/src/tests.rs"
 
 [[include.rows]]
@@ -103,6 +106,15 @@ pattern = "packages/superloop-publication-selection/README.md"
 
 [[include.rows]]
 pattern = "packages/superloop-publication-selection/src/lib.rs"
+
+[[include.rows]]
+pattern = "packages/superloop-source-identity/Cargo.toml"
+
+[[include.rows]]
+pattern = "packages/superloop-source-identity/README.md"
+
+[[include.rows]]
+pattern = "packages/superloop-source-identity/src/lib.rs"
 
 [[include.rows]]
 pattern = "packages/superloop-test-support/Cargo.toml"
