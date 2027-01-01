@@ -6,7 +6,9 @@ The selected crates are consumed as Git dependencies pinned to a full commit rev
 
 ## Verified support
 
-Only Linux has been verified. `superloop-execwrap` and `superloop-test-support` use Unix APIs. Release acceptance exercises the generated workspace on selected nightly, current stable and Rust 1.90.0 on Linux. Each crate also has an independent Git consumer test on stable and Rust 1.90.0. The package manifests inherit `rust-version = "1.90"` from the tools workspace.
+Only Linux has been verified. `superloop-execwrap` and `superloop-test-support` use Unix APIs. Release acceptance exercises the generated workspace on selected nightly, current stable and Rust 1.90.0 on Linux. Each crate also has an independent Git consumer test on stable and Rust 1.90.0. The package manifests inherit `rust-version = "1.90"` from the tools workspace. Nightly also checks the lock against the lowest direct requirements, audits it, then builds and tests the workspace offline.
+
+A fresh clone carries neither a lock nor the seven-day delay. Plain `cargo test` selects the newest compatible versions and writes a lock without the release audit.
 
 Fresh Git consumer resolution needs a reachable Cargo registry index, directly or through a configured mirror. `superloop-execwrap` tests require `/dev/full` as a character device, and `superloop-test-support` requires executable `/usr/bin/cp` wherever it runs.
 

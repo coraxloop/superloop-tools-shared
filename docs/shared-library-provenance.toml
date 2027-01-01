@@ -1,7 +1,7 @@
 # This records the source of this tree; it is not a signature. Verify that the signed tools tag named by `tools_tag` resolves to `source_commit`.
-tools_tag = "v0.37.0"
-source_commit = "e56c3faf8d174179b89570c212b07c094e21c45c"
-source_tree = "2ac7e425169999941fbf20f6490104779923a3ac"
+tools_tag = "v0.38.1"
+source_commit = "276d370082f5842efd3de3a0ac7417aebd2bb438"
+source_tree = "160485f034237856e8e0c9ecaa1bb856cc679cc0"
 source_manifest_path = "public-set.shared.toml"
 source_manifest_blob = "202cf3e73e7484cb37dd82a4def5516e2dfb9a0b"
-projection_definition = "superloop-pack/shared-projection/1"
+projection_definition = "superloop-pack/shared-projection/2"

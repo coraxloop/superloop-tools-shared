@@ -20,7 +20,7 @@ fn raw_redirect_is_byte_exact() {
         ..RoutingConfig::default()
     };
     let result = shell(
-        r"printf '\377\376\000\033[31m'; head -c 65536 /dev/zero | tr '\000' '\245'; printf '\n'",
+        r"printf '\377\376\000\033[31m'; head -c 65536 /dev/zero | LC_ALL=C tr '\000' '\245'; printf '\n'",
         &config,
     );
     assert_eq!(result.exit_code, 0);
